@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#7A0319"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F4F4"
+textColor = "#1D1F20"
+font = "Arial, Helvetica, sans-serif"
+headingFont = "Arial, Helvetica, sans-serif"
+
+[client]
+# Oculta el botón "Deploy" y el menú de opciones de Streamlit (⋮)
+toolbarMode = "minimal"

@@ -1,0 +1,15 @@
+# Entorno virtual y archivos generados por Python
+venv/
+__pycache__/
+
+# Claves privadas (API de Groq, correo): NUNCA se suben
+.streamlit/secrets.toml
+
+# Datos generados por el sensor al ejecutarse
+eventos.json
+
+# Configuración local del editor / asistente
+.claude/
+
+# Borrador local del informe (se entrega aparte)
+INFORME_TECNICO.txt
